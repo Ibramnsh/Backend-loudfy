@@ -1,0 +1,7 @@
+flask
+flask-cors
+ytmusicapi
+pytube
+youtube-dl
+yt-dlp
+requests
